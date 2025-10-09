@@ -23,7 +23,7 @@ I'm a Computer Science undergrad who's passionate about building elegant solutio
 
 ## GitHub Stats
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=ayush-sharma11&show_icons=true&theme=default)
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=ayush-sharma11&show_icons=true&theme=aura)
 
 ## Connect With Me
 
