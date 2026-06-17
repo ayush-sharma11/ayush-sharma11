@@ -1,25 +1,23 @@
-# Hi there 👋
+# Hi there
 
-I'm a Computer Science undergrad who's passionate about building elegant solutions to complex problems.
+I'm a Computer Science grature who's passionate about building elegant solutions to complex problems.
 
 ## About Me
 
-- Studying at Ramrao Adik Institute of Technology, DY Patil Deemed to be University.
-- Working as a Software Development Intern at Vector Consulting Group.
+- B. Tech. from Ramrao Adik Institute of Technology, DY Patil Deemed to be University.
+- Working as a Software Development Engineer at Vector Consulting Group.
 - Interested in collaboration on open-source projects.
 - How to reach me: [ayush@ayusharma.dev](ayush@ayusharma.dev) OR [sharma.ayush3121@gmail.com](sharma.ayush3121@gmail.com)
 
 ## Technical Skills
 
-**Languages:** Python, JavaScript/TypeScript, SQL, Java, C/C++
+**Languages:** Python, JavaScript/TypeScript, SQL, Golang, Java, C#
 
 **Frontend:** React.js, Vue.js, HTML5, CSS3, Tailwind CSS, Streamlit
 
-**Backend:** Node.js, Express, Django, FastAPI
+**Backend:** Node.js, Express, Django, FastAPI, Dotnet
 
-**Database:** MongoDB, MySQL, MS SQL Server, PostgreSQL, Redis
-
-**Tools & Platforms:** Git, Docker, AWS, Azure, CI/CD
+**Database:** MongoDB, MySQL, MS SQL Server, PostgreSQL
 
 ## GitHub Stats
 
